@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="#gameplay">Gameplay</a> · <a href="#room-tasks">Tasks</a> · <a href="#hci-design">HCI design</a> · <a href="#from-storyboard-to-game">Storyboard</a> · <a href="#usability-testing">Usability testing</a> · <a href="#documentation">Docs</a> · <a href="#team">Team</a>
+  <a href="#gameplay">Gameplay</a> · <a href="#screenshots">Screenshots</a> · <a href="#room-tasks">Tasks</a> · <a href="#hci-design">HCI design</a> · <a href="#from-storyboard-to-game">Storyboard</a> · <a href="#usability-testing">Usability testing</a> · <a href="#documentation">Docs</a> · <a href="#team">Team</a>
 </p>
 
 <p align="center"><a href="https://mariam04.itch.io/mysthaven"><img src="https://img.itch.zone/aW1nLzMyMzEyMzExLnBuZw==/original/IQwFew.png" width="680" alt="Mysthaven cover art showing a moonlit gothic manor"></a></p>
@@ -34,6 +34,53 @@ Mysthaven is a gothic social-deduction game for **4–8 players**. Explore a can
 | **Discover characters** <br> Choose a character at the lobby mirror and use their ability to help your side. | **Survive the threats** <br> Watch for Veil enemies, report discoveries, and decide whom to eject. |
 
 [Host or join a match](docs/HOW_TO_PLAY.md) · [Controls](docs/HOW_TO_PLAY.md#controls) · [Meet the cast](docs/CHARACTERS.md) · [Explore Veil enemies](docs/ENEMIES.md)
+
+## Screenshots
+
+A match from start to finish. Click any image to see it full size.
+
+<table>
+<tr>
+<td width="33%"><img src="docs/images/gameplay/01-main-menu.jpg" alt="Main menu with Play, Customize, Progression, How to Play and Exit"></td>
+<td width="33%"><img src="docs/images/gameplay/02-lobby.jpg" alt="Players walking around the manor lobby while they get ready"></td>
+<td width="33%"><img src="docs/images/gameplay/03-character-select.jpg" alt="Character select at the lobby mirror"></td>
+</tr>
+<tr>
+<td align="center"><b>1 · Main menu</b><br><sub>Clearly named choices, nothing to remember</sub></td>
+<td align="center"><b>2 · Lobby</b><br><sub>Walk around the manor while everyone gets ready</sub></td>
+<td align="center"><b>3 · Choose a character</b><br><sub>Portrait cards at the lobby mirror, then Confirm</sub></td>
+</tr>
+<tr>
+<td><img src="docs/images/gameplay/04-role-reveal.jpg" alt="Role reveal: You are the Engineer"></td>
+<td><img src="docs/images/gameplay/05-exploring-the-manor.jpg" alt="An Engineer travelling through the vents into the Library"></td>
+<td><img src="docs/images/gameplay/06-map.jpg" alt="The manor map with room names, your position and a route"></td>
+</tr>
+<tr>
+<td align="center"><b>4 · Role reveal</b><br><sub>Your role, goal and keys on one screen</sub></td>
+<td align="center"><b>5 · Explore the manor</b><br><sub>Engineers can travel through the vents</sub></td>
+<td align="center"><b>6 · Map</b><br><sub>Room names, where you are and where to go</sub></td>
+</tr>
+<tr>
+<td><img src="docs/images/gameplay/07-veil-enemy-warning.jpg" alt="A red warning before a Crawler attack"></td>
+<td><img src="docs/images/gameplay/08-emergency-meeting.jpg" alt="Emergency meeting in the discussion phase"></td>
+<td><img src="docs/images/gameplay/09-vote-confirm.jpg" alt="Voting with Confirm and Cancel buttons"></td>
+</tr>
+<tr>
+<td align="center"><b>7 · Veil enemies</b><br><sub>A red warning before the Crawler strikes, so you can dodge</sub></td>
+<td align="center"><b>8 · Emergency meeting</b><br><sub>Discuss first; voting opens when the timer ends</sub></td>
+<td align="center"><b>9 · Vote</b><br><sub>Pick a player, then Confirm or Cancel</sub></td>
+</tr>
+<tr>
+<td><img src="docs/images/gameplay/10-ejection.jpg" alt="Ejection result: Blair was ejected"></td>
+<td><img src="docs/images/gameplay/11-ghost.jpg" alt="Playing as a ghost with ghost chat"></td>
+<td><img src="docs/images/gameplay/12-results.jpg" alt="End of match: The Veil wins, with XP earned"></td>
+</tr>
+<tr>
+<td align="center"><b>10 · Ejection</b><br><sub>Everyone sees the result of the vote</sub></td>
+<td align="center"><b>11 · Ghost</b><br><sub>Eliminated players keep doing tasks, with their own chat</sub></td>
+<td align="center"><b>12 · Results</b><br><sub>Who won and why, plus the XP you earned</sub></td>
+</tr>
+</table>
 
 ## Room tasks
 
@@ -97,11 +144,42 @@ Before building anything, we sketched a whole match on paper in 16 frames: main 
 </tr>
 </table>
 
-**Sketch vs. final game.** The paper version of Restore the Crest already had the parts that made it into the game: a reference picture, draggable fragments, a pieces counter and a Reset button.
+**Sketch vs. final game.** Most of what we drew on paper made it into the game.
 
-| Low-fidelity storyboard | Final game |
-| :---: | :---: |
-| <img src="docs/images/storyboard-restore-crest.png" width="420" alt="Hand-drawn sketch of the Restore the Crest task"> | <img src="docs/images/tasks/02-restore-the-crest.jpg" width="300" alt="Restore the Crest task in the final game"> |
+<table>
+<tr>
+<th width="50%">Low-fidelity storyboard</th>
+<th width="50%">Final game</th>
+</tr>
+<tr>
+<td><img src="docs/images/storyboard-restore-crest.png" alt="Sketch of the Restore the Crest task"></td>
+<td align="center"><img src="docs/images/tasks/02-restore-the-crest.jpg" width="300" alt="Restore the Crest in the final game"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><b>Restore the Crest</b> · a reference picture, draggable fragments, a pieces counter and Reset</td>
+</tr>
+<tr>
+<td><img src="docs/images/storyboard-character-select.png" alt="Sketch of the character select screen"></td>
+<td><img src="docs/images/gameplay/03-character-select.jpg" alt="Character select in the final game"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><b>Choose a character</b> · portrait cards, your current pick marked, and Dr. Sajid locked until level 10</td>
+</tr>
+<tr>
+<td><img src="docs/images/storyboard-vote-confirm.png" alt="Sketch of the vote confirmation"></td>
+<td><img src="docs/images/gameplay/09-vote-confirm.jpg" alt="Vote confirmation in the final game"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><b>Vote</b> · select a player first, then Confirm or Cancel, with the vote timer always visible</td>
+</tr>
+<tr>
+<td><img src="docs/images/storyboard-results.png" alt="Sketch of the results screen"></td>
+<td><img src="docs/images/gameplay/12-results.jpg" alt="Results screen in the final game"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><b>Results</b> · who won and why, the XP earned, and a way back to the lobby</td>
+</tr>
+</table>
 
 Other decisions we made on paper that are in the game:
 
